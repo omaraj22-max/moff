@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="assets/react.min.js"></script>
+<script src="assets/react-dom.min.js"></script>
+<script src="assets/dc-runtime.js"></script>
+
+<title>Moffin Empresas — Verifica antes de dar crédito</title>
+<meta name="description" content="Los bancos nunca prestan a ciegas. Con Moffin usas las mismas herramientas que ellos para verificar a clientes antes de darles crédito. Reporte gratis para las primeras 10 empresas.">
+<meta property="og:title" content="Moffin Empresas — Verifica antes de dar crédito">
+<meta property="og:description" content="Cuando tu empresa da 30 días de plazo, está prestando. Con Moffin verificas como un banco: 6 fuentes oficiales, un solo reporte.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/moffin-logo.svg">
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"Graphik";src:url("assets/graphik-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Graphik";src:url("assets/graphik-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Graphik";src:url("assets/graphik-500.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Aeonik Mono";src:url("assets/aeonik-mono-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Aeonik Mono";src:url("assets/aeonik-mono-600.woff2") format("woff2");font-weight:600;font-display:swap}
+body{margin:0;background:#F8F7F2;color:#26211E;font-family:"Graphik",system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:#2C689E;text-decoration:none}
+a:hover{color:#235581;text-decoration:underline}
+</style>
+</helmet>
+<section data-screen-label="Hero" style="background:#143054;color:#E5F8FE">
+  <div style="max-width:1120px;margin:0 auto;padding:24px 24px 0;display:flex;align-items:center;justify-content:space-between;gap:16px">
+    <img src="assets/moffin-logo.svg" alt="moffin" style="height:32px;display:block">
+    <a href="#wizard" style="display:inline-block;background:#63D4FA;color:#143054;font-weight:500;font-size:14px;padding:8px 16px;border-radius:8px;text-decoration:none" style-hover="background:#87DDFB;color:#143054;text-decoration:none">Reporte gratis</a>
+  </div>
+  <div style="max-width:1120px;margin:0 auto;padding:80px 24px 64px;display:flex;flex-direction:column;gap:32px">
+    <h1 style="margin:0;font-size:clamp(40px,7vw,80px);line-height:1.05;font-weight:700;color:#FFFFFF;max-width:900px;text-wrap:pretty">Los bancos nunca prestan a ciegas.<br><span style="color:#63D4FA">¿Por qué tu empresa sí?</span></h1>
+    <p style="margin:0;font-size:clamp(18px,2.5vw,22px);line-height:1.5;color:#B4EEFD;max-width:640px;text-wrap:pretty">Cuando un banco presta, verifica antes — y nadie lo llama desconfiado. Cuando tu empresa da 30 días de plazo, también está prestando. Con Moffin usas las mismas herramientas que ellos.</p>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
+      <a href="#wizard" style="display:inline-block;background:#63D4FA;color:#143054;font-weight:500;font-size:18px;padding:16px 32px;border-radius:8px;text-decoration:none" style-hover="background:#87DDFB;color:#143054;text-decoration:none">Quiero mi reporte gratis</a>
+      <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:14px;color:#87DDFB">Quedan {{ spotsLeft }} de 10 lugares</span>
+    </div>
+  </div>
+  <div style="border-top:1px solid #1A4368;background:#0F2440">
+    <div style="max-width:1120px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:24px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#3E8DCB">El reporte cuesta</span>
+        <span style="font-size:18px;color:#E5F8FE"><span style="font-family:'Aeonik Mono',Menlo,monospace;text-decoration:line-through;color:#52B5EB">$2,000 MXN</span> — <strong style="font-weight:700;color:#FFFFFF">el primero va gratis</strong> para las primeras 10 empresas</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#3E8DCB">El trato, de frente</span>
+        <span style="font-size:18px;color:#E5F8FE">Te damos un código, lo usas con un cliente real y nos cuentas la neta en <strong style="font-weight:700;color:#FFFFFF">una plática de 20 minutos</strong>. Sin letra chiquita.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Comparación" style="background:#FFFFFF;border-bottom:1px solid #D8D8D8">
+  <div style="max-width:1120px;margin:0 auto;padding:80px 24px">
+    <h2 style="margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:700;text-wrap:pretty">Estás a punto de venderle a crédito a alguien que apenas conoces.</h2>
+    <p style="margin:0 0 40px;font-size:18px;color:#575757">Mismo riesgo. Dos maneras de decidir.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px">
+      <div style="border:2px solid #143054;border-radius:12px;overflow:hidden">
+        <div style="background:#143054;color:#FFFFFF;padding:16px 24px;font-weight:500;font-size:18px">Así decide un banco</div>
+        <div style="display:flex;flex-direction:column">
+          <div style="padding:16px 24px;border-bottom:1px solid #EDEDED;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">01</span><span style="font-size:16px">Consulta el Buró de Crédito del solicitante</span></div>
+          <div style="padding:16px 24px;border-bottom:1px solid #EDEDED;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">02</span><span style="font-size:16px">Valida la identidad del firmante contra el INE</span></div>
+          <div style="padding:16px 24px;border-bottom:1px solid #EDEDED;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">03</span><span style="font-size:16px">Revisa SAT, adeudos fiscales y listas de riesgo</span></div>
+          <div style="padding:16px 24px;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">04</span><span style="font-size:16px">Busca demandas y antecedentes judiciales</span></div>
+        </div>
+      </div>
+      <div style="border:2px dashed #C8C8C8;border-radius:12px;overflow:hidden">
+        <div style="background:#EBE8DA;color:#26211E;padding:16px 24px;font-weight:500;font-size:18px">Así decide tu empresa hoy</div>
+        <div style="display:flex;flex-direction:column">
+          <div style="padding:16px 24px;border-bottom:1px solid #EDEDED;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#ADA175">01</span><span style="font-size:16px;color:#575757">Le pides papeles al propio interesado</span></div>
+          <div style="padding:16px 24px;border-bottom:1px solid #EDEDED;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#ADA175">02</span><span style="font-size:16px;color:#575757">Confías en la firma y en la tarjeta de presentación</span></div>
+          <div style="padding:16px 24px;border-bottom:1px solid #EDEDED;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#ADA175">03</span><span style="font-size:16px;color:#575757">Buscas su nombre en Google</span></div>
+          <div style="padding:16px 24px;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#ADA175">04</span><span style="font-size:16px;color:#575757">Preguntas a un conocido del gremio</span></div>
+        </div>
+      </div>
+    </div>
+    <p style="margin:40px 0 0;font-size:clamp(20px,3vw,24px);font-weight:500;color:#26211E;text-wrap:pretty">No es desconfianza. Es cómo se cierran las ventas que sí se cobran. <br><span style="color: rgb(44, 104, 158);">Verifica antes de dar crédito.</span></p>
+    <div style="margin:32px 0 0;display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+      <a href="#wizard" style="display:inline-block;background:#2C689E;color:#FFFFFF;font-weight:500;font-size:18px;padding:16px 32px;border-radius:8px;text-decoration:none" style-hover="background:#235581;color:#FFFFFF;text-decoration:none">Quiero mi reporte gratis</a>
+      <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#7B7B7B">6 preguntas · menos de un minuto</span>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Te suena" style="border-bottom:1px solid #D8D8D8">
+  <div style="max-width:1120px;margin:0 auto;padding:80px 24px">
+    <h2 style="margin:0 0 40px;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:700">Da igual la silla en la que estés sentado</h2>
+    <div style="display:flex;flex-direction:column;border-top:2px solid #26211E">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px;padding:32px 0;border-bottom:1px solid #D8D8D8;align-items:baseline">
+        <span style="font-size:20px;font-weight:500">Si eres el dueño</span>
+        <p style="margin:0;font-size:17px;color:#575757;text-wrap:pretty">Te piden crédito y no sabes si puedes confiar. Si un cliente no te paga, el hueco lo tapas tú: no solo pierdes la venta, pierdes liquidez — y el atraso se corre a proveedores y nómina.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px;padding:32px 0;border-bottom:1px solid #D8D8D8;align-items:baseline">
+        <span style="font-size:20px;font-weight:500">Si vendes</span>
+        <p style="margin:0;font-size:17px;color:#575757;text-wrap:pretty">Sabes que a crédito cerrarías más, pero tu empresa dice "no podemos confiarnos" y pierdes grandes ventas esperando un sí.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px;padding:32px 0;border-bottom:1px solid #D8D8D8;align-items:baseline">
+        <span style="font-size:20px;font-weight:500">Si cobras</span>
+        <p style="margin:0;font-size:17px;color:#575757;text-wrap:pretty">Persigues pagos todo el mes y sabes la verdad incómoda: el impago no empezó en la cobranza. Empezó el día que se aprobó esa venta sin verificar al cliente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Reporte ejemplo" style="background:#FFFFFF;border-bottom:1px solid #D8D8D8">
+  <div style="max-width:1120px;margin:0 auto;padding:80px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:48px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:24px;position:sticky;top:24px">
+      <h2 style="margin:0;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:700;text-wrap:pretty">Esto te va a decir tu reporte</h2>
+      <p style="margin:0;font-size:18px;color:#575757;text-wrap:pretty">Dos ejemplos: una empresa donde el reporte enciende focos rojos, y una persona física con actividad empresarial que sale limpia. Las 6 fuentes consultadas en ambos casos.</p>
+      <p style="margin:0;font-size:18px;color:#575757;text-wrap:pretty"><strong style="font-weight: 500; color: rgb(38, 33, 30);">Te damos los datos. La decisión es tuya</strong> — tú conoces tu giro, tu margen y cuánto riesgo aguantas.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:0">
+      <div style="display:flex;gap:8px;padding:0 0 16px">
+        <button sc-camel-on-click="{{ tabRojos }}" style="{{ tabRojosStyle }}">Empresa · focos rojos</button>
+        <button sc-camel-on-click="{{ tabVerdes }}" style="{{ tabVerdesStyle }}">Persona física · focos verdes</button>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #C8C8C8;border-radius:12px;box-shadow:0 12px 28px rgba(38,33,30,0.08), 0 2px 4px rgba(38,33,30,0.04);overflow:hidden">
+        <div style="background:#143054;color:#FFFFFF;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+          <div style="display:flex;align-items:center;gap:8px">
+            <span style="font-size:16px;font-weight:700">Reporte Moffin Empresas</span>
+            <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:11px;color:#87DDFB">{{ repFolio }}</span>
+          </div>
+          <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:11px;font-weight:600;letter-spacing:0.06em;background:#FFE6FD;color:#BD0EA2;padding:4px 8px;border-radius:4px">EJEMPLO · DATOS FICTICIOS</span>
+        </div>
+        <div style="padding:16px 24px;border-bottom:1px solid #EDEDED;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline">
+          <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:12px;color:#7B7B7B">{{ repSubject }}</span>
+          <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:11px;color:#999999">{{ repTipo }}</span>
+        </div>
+        <div style="display:flex;flex-direction:column">
+          <sc-for list="{{ repRows }}" as="row" hint-placeholder-count="6">
+            <div style="{{ row.rowStyle }}">
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span style="font-size:14px;font-weight:500">{{ row.fuente }}</span><span style="{{ row.badgeStyle }}">{{ row.badge }}</span></div>
+              <div style="display:flex;flex-direction:column;gap:6px">
+                <sc-for list="{{ row.checks }}" as="chk" hint-placeholder-count="1">
+                  <div style="display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-left:12px;border-left:2px solid #E3E3E3">
+                    <div style="display:flex;flex-direction:column;gap:1px">
+                      <span style="font-size:13px;font-weight:500;color:#26211E">{{ chk.label }}</span>
+                      <span style="font-size:13px;color:#575757">{{ chk.detalle }}</span>
+                    </div>
+                    <sc-if value="{{ chk.isOk }}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#0B9069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;align-self:center"><circle cx="12" cy="12" r="10"></circle><path d="M8 12.5l2.5 2.5L16 9.5"></path></svg></sc-if>
+                    <sc-if value="{{ chk.isWarn }}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#9F8E63" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;align-self:center"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="7.5" x2="12" y2="13"></line><line x1="12" y1="16.5" x2="12.01" y2="16.5"></line></svg></sc-if>
+                    <sc-if value="{{ chk.isBad }}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#BD0EA2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;align-self:center"><circle cx="12" cy="12" r="10"></circle><line x1="9" y1="9" x2="15" y2="15"></line><line x1="15" y1="9" x2="9" y2="15"></line></svg></sc-if>
+                  </div>
+                </sc-for>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="padding:16px 24px;background:#143054;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:11px;letter-spacing:0.06em;color:#87DDFB">RESULTADO GLOBAL</span>
+            <span style="font-size:13px;color:#E5F8FE">{{ globalDetail }}</span>
+          </div>
+          <span style="{{ globalStyle }}">{{ globalLabel }}</span>
+        </div>
+        <div style="padding:12px 24px;background:#F8F7F2;border-top:1px solid #EDEDED;font-family:'Aeonik Mono',Menlo,monospace;font-size:11px;color:#7B7B7B">FIN DEL REPORTE · {{ repFuentesLine }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="6 fuentes" style="border-bottom:1px solid #D8D8D8">
+  <div style="max-width:1120px;margin:0 auto;padding:80px 24px">
+    <h2 style="margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:700">6 fuentes oficiales. Un solo reporte.</h2>
+    <p style="margin:0 0 40px;font-size:18px;color:#575757">Todo en palabras de negocio, sin tecnicismos — no necesitas ser experto en crédito, ni contratar a uno.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px">
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">01</span><span style="font-size:17px;font-weight:500">SAT y lista negra de facturas falsas</span><p style="margin:0;font-size:15px;color:#575757;text-wrap:pretty">Para que sepas si factura en regla o si el SAT ya lo listó por operaciones simuladas.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">02</span><span style="font-size:17px;font-weight:500">Registro Público de Comercio</span><p style="margin:0;font-size:15px;color:#575757;text-wrap:pretty">Para que confirmes que la empresa existe legalmente y es la misma que te pide el plazo.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">03</span><span style="font-size:17px;font-weight:500">Identidad del representante (INE)</span><p style="margin:0;font-size:15px;color:#575757;text-wrap:pretty">Para que sepas que quien firma es quien dice ser, contra la Lista Nominal.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">04</span><span style="font-size:17px;font-weight:500">Buró de Crédito</span><p style="margin:0;font-size:15px;color:#575757;text-wrap:pretty">Para que veas cómo paga sus otras deudas — antes de que la siguiente sea la tuya.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">05</span><span style="font-size:17px;font-weight:500">Demandas y antecedentes judiciales</span><p style="margin:0;font-size:15px;color:#575757;text-wrap:pretty">Para que sepas si otros proveedores ya la demandaron por no pagar.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">06</span><span style="font-size:17px;font-weight:500">Listas de riesgo y adeudos fiscales</span><p style="margin:0;font-size:15px;color:#575757;text-wrap:pretty">Para que no te metas en un problema legal que no es tuyo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Autoridad" style="background:#FFFFFF;border-bottom:1px solid #D8D8D8">
+  <div style="max-width:1120px;margin:0 auto;padding:80px 24px;display:flex;flex-direction:column;gap:32px">
+    <h2 style="margin:0;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:700;max-width:800px;text-wrap:pretty">La misma infraestructura que ya usan los bancos. Literalmente.</h2>
+    <p style="margin:0;font-size:18px;color:#575757;max-width:720px;text-wrap:pretty">Moffin no es un despacho ni una app nueva. Lleva más de 6 años siendo la infraestructura con la que bancos, financieras y arrendadoras de México evalúan riesgo. Ese acceso pedía integración técnica y contrato anual. Hoy, con <strong style="font-weight:500;color:#26211E">Moffin Empresas</strong>, ese acceso se abre a cualquier empresa: sin API, sin contrato anual, un reporte a la vez.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px;border-top:2px solid #26211E;padding-top:32px">
+      <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:32px;font-weight:600;color:#143054">+6 años</span><span style="font-size:15px;color:#575757">verificando para el sistema financiero mexicano</span></div>
+      <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:32px;font-weight:600;color:#143054">+2,000,000</span><span style="font-size:15px;color:#575757">consultas de personas y empresas</span></div>
+      <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:32px;font-weight:600;color:#143054">+170</span><span style="font-size:15px;color:#575757">instituciones financieras confían en Moffin</span></div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Como le hacemos" style="border-bottom:1px solid #D8D8D8">
+  <div style="max-width:1120px;margin:0 auto;padding:80px 24px">
+    <h2 style="margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:700">¿Cómo le hacemos?</h2>
+    <p style="margin:0 0 40px;font-size:18px;color:#575757">Seis pasos, cero letra chiquita.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px">
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">01</span><p style="margin:0;font-size:16px;color:#26211E;text-wrap:pretty">Respondes las 6 preguntas de aquí abajo. Menos de un minuto.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">02</span><p style="margin:0;font-size:16px;color:#26211E;text-wrap:pretty">Agendamos tu plática de 20 minutos y te mandamos tu código.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">03</span><p style="margin:0;font-size:16px;color:#26211E;text-wrap:pretty">Antes de la cita, usas tu código para pedir el reporte de una empresa real — un cliente o un proveedor. Sale en cero pesos.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">04</span><p style="margin:0;font-size:16px;color:#26211E;text-wrap:pretty">Esa empresa autoriza por correo — requisito legal para consultar su Buró de Crédito.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">05</span><p style="margin:0;font-size:16px;color:#26211E;text-wrap:pretty">Recibes tu reporte en cuestión de minutos.</p></div>
+      <div style="background:#FFFFFF;border:1px solid #D8D8D8;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:13px;color:#2C689E">06</span><p style="margin:0;font-size:16px;color:#26211E;text-wrap:pretty">Nos reunimos y nos dices la neta: qué te sirvió, qué le falta, qué no se entendió.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="wizard" data-screen-label="Wizard" style="background:#143054">
+  <div style="max-width:640px;margin:0 auto;padding:80px 24px">
+    <h2 style="margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:700;color:#FFFFFF">Pide tu reporte gratis</h2>
+    <p style="margin:0 0 32px;font-size:16px;color:#B4EEFD">6 preguntas, menos de un minuto. Quedan {{ spotsLeft }} de 10 lugares gratis.</p>
+    <div style="background:#FFFFFF;border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,0.2);padding:32px 24px">
+      <sc-if value="{{ isActive }}" hint-placeholder-val="{{ true }}">
+        <div style="display:flex;flex-direction:column;gap:24px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="display:flex;justify-content:space-between;align-items:baseline">
+              <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:12px;color:#7B7B7B">PASO {{ stepNum }} DE 6</span>
+              <sc-if value="{{ canGoBack }}" hint-placeholder-val="{{ false }}"><button sc-camel-on-click="{{ goBack }}" style="background:none;border:none;padding:0;font-family:'Graphik',sans-serif;font-size:14px;color:#2C689E;cursor:pointer" style-hover="color:#235581">← Regresar</button></sc-if>
+            </div>
+            <div style="height:4px;background:#EDEDED;border-radius:999px;overflow:hidden"><div style="{{ barStyle }}"></div></div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <h3 style="margin:0;font-size:24px;line-height:1.3;font-weight:500">{{ qTitle }}</h3>
+            <sc-if value="{{ qSub }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:14px;color:#7B7B7B">{{ qSub }}</p></sc-if>
+          </div>
+          <sc-if value="{{ isOptionStep }}" hint-placeholder-val="{{ true }}">
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <sc-for list="{{ qOptions }}" as="opt" hint-placeholder-count="4">
+                <button sc-camel-on-click="{{ opt.pick }}" style="text-align:left;background:#F7F7F7;border:1px solid #D8D8D8;border-radius:8px;padding:16px;font-family:'Graphik',sans-serif;font-size:16px;color:#26211E;cursor:pointer;transition:background 120ms cubic-bezier(0.2,0,0,1)" style-hover="background:#E5F8FE;border:1px solid #63D4FA">{{ opt.label }}</button>
+              </sc-for>
+              <sc-if value="{{ showOtro }}" hint-placeholder-val="{{ false }}">
+                <div style="display:flex;gap:8px;margin-top:8px">
+                  <input value="{{ giroOtro }}" sc-camel-on-change="{{ onGiroOtro }}" placeholder="Escribe tu giro" style="flex:1;border:1px solid #D8D8D8;border-radius:8px;padding:16px;font-family:'Graphik',sans-serif;font-size:16px;background:#FFFFFF">
+                  <button sc-camel-on-click="{{ giroContinue }}" style="background:#2C689E;color:#FFFFFF;border:none;border-radius:8px;padding:16px 24px;font-family:'Graphik',sans-serif;font-size:16px;font-weight:500;cursor:pointer" style-hover="background:#235581">Seguir</button>
+                </div>
+              </sc-if>
+            </div>
+          </sc-if>
+          <sc-if value="{{ isContact }}" hint-placeholder-val="{{ false }}">
+            <div style="display:flex;flex-direction:column;gap:16px">
+              <div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:14px;font-weight:500">Tu nombre</label><input value="{{ c.nombre }}" sc-camel-on-change="{{ onNombre }}" placeholder="Nombre y apellido" style="border:1px solid #D8D8D8;border-radius:8px;padding:16px;font-family:'Graphik',sans-serif;font-size:16px;background:#FFFFFF"></div>
+              <div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:14px;font-weight:500">WhatsApp</label><input value="{{ c.whatsapp }}" sc-camel-on-change="{{ onWhatsapp }}" placeholder="10 dígitos" sc-camel-input-mode="tel" style="border:1px solid #D8D8D8;border-radius:8px;padding:16px;font-family:'Aeonik Mono',Menlo,monospace;font-size:16px;background:#FFFFFF"></div>
+              <div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:14px;font-weight:500">Correo</label><input value="{{ c.correo }}" sc-camel-on-change="{{ onCorreo }}" placeholder="tú@tuempresa.mx" sc-camel-input-mode="email" style="border:1px solid #D8D8D8;border-radius:8px;padding:16px;font-family:'Graphik',sans-serif;font-size:16px;background:#FFFFFF"></div>
+              <div style="display:flex;flex-direction:column;gap:8px"><label style="font-size:14px;font-weight:500">Sitio web o página de Facebook / Instagram</label><input value="{{ c.sitio }}" sc-camel-on-change="{{ onSitio }}" placeholder="tuempresa.mx o facebook.com/tuempresa" style="border:1px solid #D8D8D8;border-radius:8px;padding:16px;font-family:'Graphik',sans-serif;font-size:16px;background:#FFFFFF"></div>
+              <sc-if value="{{ contactError }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:14px;color:#BD0EA2">{{ contactError }}</p></sc-if>
+              <button sc-camel-on-click="{{ submitContact }}" style="background:#2C689E;color:#FFFFFF;border:none;border-radius:8px;padding:16px 24px;font-family:'Graphik',sans-serif;font-size:16px;font-weight:500;cursor:pointer" style-hover="background:#235581">{{ submitLabel }}</button>
+              <p style="margin:0;font-size:12px;color:#999999;text-align:center">Tus datos solo los usa el equipo de Moffin para contactarte. <a href="https://moffin.mx/aviso-de-privacidad" target="_blank" rel="noopener">Aviso de privacidad</a></p>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+      <sc-if value="{{ isRejected }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <h3 style="margin:0;font-size:24px;line-height:1.3;font-weight:500">Si todo lo cobras de contado, este reporte todavía no te sirve</h3>
+          <p style="margin:0;font-size:16px;color:#575757;text-wrap:pretty">Y no te vamos a vender algo que no necesitas. El reporte es para quien da plazo — o está a punto de darlo. Si un día decides abrir crédito, aquí vamos a estar.</p>
+          <button sc-camel-on-click="{{ backFromReject }}" style="align-self:flex-start;background:#F7F7F7;border:1px solid #D8D8D8;border-radius:8px;padding:16px 24px;font-family:'Graphik',sans-serif;font-size:16px;color:#26211E;cursor:pointer" style-hover="background:#EDEDED">← Cambiar mi respuesta</button>
+        </div>
+      </sc-if>
+      <sc-if value="{{ isDone }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;flex-direction:column;gap:24px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:11px;font-weight:600;letter-spacing:0.06em;background:#EDFDF5;color:#0B9069;padding:4px 8px;border-radius:999px;align-self:flex-start">REGISTRADO</span>
+            <h3 style="margin:0;font-size:24px;line-height:1.3;font-weight:500">Listo. Apartaste tu lugar.</h3>
+            <p style="margin:0;font-family:'Aeonik Mono',Menlo,monospace;font-size:16px;color:#2C689E">Folio {{ folio }}</p>
+          </div>
+          <p style="margin:0;font-size:16px;color:#575757;text-wrap:pretty">El equipo de Moffin te va a contactar por WhatsApp para agendar tu plática de 20 minutos y mandarte tu código. Lo usas con un cliente o proveedor real antes de la cita — y en la plática nos dices la neta: qué te sirvió, qué le falta, qué no se entendió.</p>
+          <a href="{{ waHref }}" target="_blank" rel="noopener" style="display:block;text-align:center;background:#2C689E;color:#FFFFFF;font-weight:500;font-size:16px;padding:16px 24px;border-radius:8px;text-decoration:none" style-hover="background:#235581;color:#FFFFFF;text-decoration:none">Escríbenos por WhatsApp ahora</a>
+          <sc-if value="{{ showCalc }}" hint-placeholder-val="{{ false }}">
+            <div style="border:1px dashed #C8C8C8;border-radius:8px;padding:24px;background:#F8F7F2;display:flex;flex-direction:column;gap:8px">
+              <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:12px;letter-spacing:0.04em;text-transform:uppercase;color:#7B7B7B">Mientras tanto, una cuenta rápida</span>
+              <p style="margin:0;font-size:16px;color:#26211E">Verificar como lo haces hoy te cuesta alrededor de <strong style="font-family:'Aeonik Mono',Menlo,monospace;font-weight:600">{{ calcAnnual }}</strong> al año.</p>
+              <p style="margin:0;font-size:13px;color:#7B7B7B">{{ calcNote }}</p>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+</section>
+
+<footer data-screen-label="Footer" style="background:#0F2440;color:#B4EEFD">
+  <div style="max-width:1120px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:24px">
+    <p style="margin:0;font-size:24px;font-weight:500;color:#FFFFFF;text-wrap:pretty">Una relación de confianza empieza con libros abiertos.</p>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid #1A4368;padding-top:24px">
+      <img src="assets/moffin-logo.svg" alt="moffin" style="height:32px">
+      <div style="display:flex;align-items:center;gap:24px">
+        <span style="font-family:'Aeonik Mono',Menlo,monospace;font-size:12px;color:#3E8DCB">VERIFICA ANTES DE DAR CRÉDITO</span>
+        <a href="https://moffin.com/es/company" target="_blank" rel="noopener" style="font-size:14px;color:#87DDFB" style-hover="color:#B4EEFD">Conoce Moffin</a>
+        <a href="https://moffin.mx/aviso-de-privacidad" target="_blank" rel="noopener" style="font-size:14px;color:#87DDFB" style-hover="color:#B4EEFD">Aviso de privacidad</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;waNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5215500000000&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Config&quot;},&quot;endpoint&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Config&quot;},&quot;pixelId&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Config&quot;}}">
+class Component extends DCLogic {
+  state = {
+    step: 0, answers: {}, giroOtro: '', showOtro: false,
+    c: { nombre: '', whatsapp: '', correo: '', sitio: '' },
+    contactError: '', ocupados: 0, status: 'active', folio: '', sending: false,
+    reportTab: 'rojos'
+  };
+  REPORTS = {
+    rojos: {
+      folio: 'RM-2026-000114', subject: 'COMERCIALIZADORA ARVEX, S.A. DE C.V.', tipo: 'PERSONA MORAL',
+      rows: [
+        { fuente: 'SAT', checks: [
+          { label: 'Opinión de cumplimiento', sev: 'warn', detalle: 'Opinión negativa: adeudos fiscales activos.' },
+          { label: 'Lista 69-B (facturas falsas)', sev: 'ok', detalle: 'No aparece en la lista de operaciones simuladas.' }
+        ]},
+        { fuente: 'Registro Público de Comercio', checks: [
+          { label: 'Existencia y razón social', sev: 'bad', detalle: 'El número de registro que presentó corresponde a otra empresa: "GRUPO ARVEX LOGÍSTICA, S. DE R.L. DE C.V.". El nombre no coincide.' }
+        ]},
+        { fuente: 'Representante legal', checks: [
+          { label: 'Credencial INE / Lista Nominal', sev: 'ok', detalle: 'Credencial vigente y coincidente con la Lista Nominal.' },
+          { label: 'RFC de la empresa vs. firmante', sev: 'bad', detalle: 'El RFC está registrado a nombre de otra persona, no del representante que firma.' }
+        ]},
+        { fuente: 'Buró de Crédito', checks: [
+          { label: 'Comportamiento de pago', sev: 'bad', detalle: 'Dos créditos con atrasos de más de 90 días en los últimos 12 meses.' }
+        ]},
+        { fuente: 'Demandas y juicios', checks: [
+          { label: 'Demandas mercantiles y antecedentes', sev: 'ok', detalle: 'Sin demandas ni antecedentes judiciales encontrados.' }
+        ]},
+        { fuente: 'Listas de riesgo internacionales', checks: [
+          { label: 'Listas de sanciones de EE. UU., la ONU y otros países', sev: 'ok', detalle: 'No aparece señalada en ninguna lista.' }
+        ]}
+      ]
+    },
+    verdes: {
+      folio: 'RM-2026-000115', subject: 'MARÍA FERNANDA RUIZ OLVERA', tipo: 'PERSONA FÍSICA CON ACTIVIDAD EMPRESARIAL',
+      rows: [
+        { fuente: 'SAT', checks: [
+          { label: 'Opinión de cumplimiento', sev: 'ok', detalle: 'Opinión positiva. RFC activo, sin adeudos fiscales.' },
+          { label: 'Lista 69-B (facturas falsas)', sev: 'ok', detalle: 'No aparece en la lista de operaciones simuladas.' },
+          { label: 'Titularidad del RFC', sev: 'ok', detalle: 'Registrado a su nombre; coincide con la CURP.' }
+        ]},
+        { fuente: 'Identidad', checks: [
+          { label: 'Credencial INE / Lista Nominal', sev: 'ok', detalle: 'Credencial vigente y coincidente con la Lista Nominal.' },
+          { label: 'CURP ante RENAPO', sev: 'ok', detalle: 'CURP validada; coincide con la identificación presentada.' }
+        ]},
+        { fuente: 'Buró de Crédito', checks: [
+          { label: 'Comportamiento de pago', sev: 'ok', detalle: 'Historial de 8 años. Sin atrasos en 24 meses; cuentas al corriente.' }
+        ]},
+        { fuente: 'Demandas y juicios', checks: [
+          { label: 'Demandas mercantiles y antecedentes', sev: 'ok', detalle: 'Sin demandas ni antecedentes judiciales a su nombre.' }
+        ]},
+        { fuente: 'Listas de riesgo internacionales', checks: [
+          { label: 'Listas de sanciones de EE. UU., la ONU y otros países', sev: 'ok', detalle: 'No aparece señalada en ninguna lista.' }
+        ]}
+      ]
+    }
+  };
+  QS = [
+    { key: 'rol', title: '¿Cuál es tu rol en la empresa?', opts: ['Soy dueño o socio', 'Dirijo un área', 'Estoy en ventas', 'Estoy en crédito y cobranza'] },
+    { key: 'giro', title: '¿A qué se dedica tu empresa?', sub: 'Ningún giro se rechaza.', opts: ['Distribución y mayoreo', 'Manufactura', 'Construcción y materiales', 'Agroindustria y alimentos', 'Transporte y logística', 'Comercio', 'Servicios profesionales', 'Tecnología', 'Otro giro'] },
+    { key: 'plazo', title: '¿Das plazo de pago a clientes nuevos?', opts: ['Sí, así se vende en mi giro', 'A algunos clientes', 'Todavía no, pero lo estoy pensando', 'No, todo de contado'] },
+    { key: 'decides', title: 'Hoy, ¿con qué decides darle crédito a alguien?', opts: ['Pido papeles y los reviso yo', 'Lo mando investigar', 'Uso buró o una plataforma', 'Confianza y referencias'] },
+    { key: 'costo', title: '¿Cuánto te cuesta verificar a un cliente nuevo?', sub: 'Papeles, tiempo de tu gente, investigadores externos…', opts: ['No lo tengo medido', 'Menos de $500', 'Entre $500 y $2,000', 'Entre $2,000 y $5,000', 'Más de $5,000'] },
+    { key: 'contacto', title: '¿A dónde te contactamos?', contact: true }
+  ];
+  COSTO_MID = { 'Menos de $500': 400, 'Entre $500 y $2,000': 1250, 'Entre $2,000 y $5,000': 3500, 'Más de $5,000': 6000 };
+  componentDidMount() {
+    const p = new URLSearchParams(location.search);
+    this.utms = {};
+    ['source', 'medium', 'campaign', 'content', 'term'].forEach(k => {
+      const v = p.get('utm_' + k); if (v) this.utms['utm_' + k] = v;
+    });
+    const pid = this.props.pixelId ?? '';
+    if (pid && !window.fbq) {
+      !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s) }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+      window.fbq('init', pid); window.fbq('track', 'PageView');
+    }
+    const ep = this.props.endpoint ?? '';
+    if (ep) {
+      fetch(ep + '?action=lugares').then(r => r.json()).then(d => {
+        if (d && typeof d.ocupados === 'number') this.setState({ ocupados: d.ocupados });
+      }).catch(() => {});
+    }
+  }
+  pick(key, label) {
+    if (key === 'giro' && label === 'Otro giro') { this.setState({ showOtro: true }); return; }
+    if (key === 'plazo' && label === 'No, todo de contado') {
+      this.setState({ answers: { ...this.state.answers, [key]: label }, status: 'rejected' });
+      return;
+    }
+    this.setState({ answers: { ...this.state.answers, [key]: label }, step: this.state.step + 1, showOtro: false });
+  }
+  submit() {
+    const c = this.state.c;
+    const digits = c.whatsapp.replace(/\D/g, '');
+    if (!c.nombre.trim()) return this.setState({ contactError: 'Falta tu nombre.' });
+    if (digits.length < 10) return this.setState({ contactError: 'El WhatsApp necesita 10 dígitos.' });
+    if (!/.+@.+\..+/.test(c.correo)) return this.setState({ contactError: 'Revisa el correo.' });
+    if (!c.sitio.trim()) return this.setState({ contactError: 'Falta tu sitio web o página de Facebook / Instagram.' });
+    if (this.state.sending) return;
+    const folio = 'MF-' + Math.random().toString(36).slice(2, 8).toUpperCase();
+    const payload = { ...this.state.answers, giroOtro: this.state.giroOtro, ...c, whatsapp: digits, folio, ...this.utms, ts: new Date().toISOString(), landing: 'banco' };
+    this.setState({ sending: true, contactError: '' });
+    const ep = this.props.endpoint ?? '';
+    const send = ep ? fetch(ep, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(payload) }).catch(() => {}) : Promise.resolve();
+    send.finally(() => {
+      if (window.fbq) window.fbq('track', 'Lead');
+      this.setState({ status: 'done', folio, sending: false });
+    });
+  }
+  renderVals() {
+    const s = this.state, q = this.QS[s.step];
+    const waNum = this.props.waNumber ?? '5215500000000';
+    const waMsg = encodeURIComponent('Hola, soy ' + s.c.nombre + '. Acabo de registrarme para mi reporte de verificación gratis (folio ' + s.folio + ').');
+    const mid = this.COSTO_MID[s.answers.costo];
+    const annual = mid ? (15 * mid) : 0;
+    const rep = this.REPORTS[s.reportTab];
+    const tabBase = 'font-family:Graphik,sans-serif;font-size:14px;font-weight:500;padding:10px 16px;border-radius:8px;cursor:pointer;transition:background 120ms cubic-bezier(0.2,0,0,1);';
+    const badgeCss = ok => "font-family:'Aeonik Mono',Menlo,monospace;font-size:10px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;" + (ok ? 'background:#EDFDF5;color:#0B9069;' : 'background:#FFE6FD;color:#BD0EA2;');
+    const rowsOut = rep.rows.map((r, i) => {
+      const srcOk = r.checks.every(c => c.sev === 'ok');
+      return {
+        fuente: r.fuente,
+        badge: srcOk ? 'SIN HALLAZGOS' : 'HALLAZGO',
+        rowStyle: 'padding:16px 24px;display:flex;flex-direction:column;gap:8px;' + (i === rep.rows.length - 1 ? '' : 'border-bottom:1px solid #EDEDED;') + (srcOk ? '' : 'background:#FFF3FD;'),
+        badgeStyle: badgeCss(srcOk),
+        checks: r.checks.map(c => ({ label: c.label, detalle: c.detalle, isOk: c.sev === 'ok', isWarn: c.sev === 'warn', isBad: c.sev === 'bad' }))
+      };
+    });
+    const allChecks = rep.rows.flatMap(r => r.checks);
+    const nChecks = allChecks.length;
+    const nBad = allChecks.filter(c => c.sev === 'bad').length;
+    const nWarn = allChecks.filter(c => c.sev === 'warn').length;
+    const nHallazgos = nBad + nWarn;
+    return {
+      repFolio: rep.folio, repSubject: rep.subject, repTipo: rep.tipo, repRows: rowsOut,
+      repFuentesLine: rep.rows.length + '/' + rep.rows.length + ' FUENTES CONSULTADAS',
+      globalLabel: nHallazgos === 0 ? 'SIN HALLAZGOS' : (nHallazgos + (nHallazgos === 1 ? ' HALLAZGO' : ' HALLAZGOS')),
+      globalStyle: "font-family:'Aeonik Mono',Menlo,monospace;font-size:11px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap;" + (nHallazgos === 0 ? 'background:#EDFDF5;color:#0B9069;' : 'background:#FFE6FD;color:#BD0EA2;'),
+      globalDetail: nChecks + ' verificaciones en ' + rep.rows.length + ' fuentes · ' + (nChecks - nHallazgos) + ' sin hallazgos · ' + nHallazgos + ' con hallazgo',
+      tabRojos: () => this.setState({ reportTab: 'rojos' }),
+      tabVerdes: () => this.setState({ reportTab: 'verdes' }),
+      tabRojosStyle: tabBase + (s.reportTab === 'rojos' ? 'background:#143054;color:#FFFFFF;border:1px solid #143054;' : 'background:#FFFFFF;color:#26211E;border:1px solid #D8D8D8;'),
+      tabVerdesStyle: tabBase + (s.reportTab === 'verdes' ? 'background:#143054;color:#FFFFFF;border:1px solid #143054;' : 'background:#FFFFFF;color:#26211E;border:1px solid #D8D8D8;'),
+      spotsLeft: Math.max(0, 10 - s.ocupados),
+      isActive: s.status === 'active',
+      isRejected: s.status === 'rejected',
+      isDone: s.status === 'done',
+      stepNum: s.step + 1,
+      canGoBack: s.step > 0,
+      goBack: () => this.setState({ step: Math.max(0, s.step - 1), showOtro: false, contactError: '' }),
+      barStyle: 'height:4px;width:' + Math.round(((s.step + 1) / 6) * 100) + '%;background:#2C689E;border-radius:999px;transition:width 180ms cubic-bezier(0.2,0,0,1)',
+      qTitle: q.title, qSub: q.sub || false,
+      isOptionStep: !q.contact,
+      isContact: !!q.contact,
+      qOptions: (q.opts || []).map(label => ({ label, pick: () => this.pick(q.key, label) })),
+      showOtro: s.showOtro, giroOtro: s.giroOtro,
+      onGiroOtro: e => this.setState({ giroOtro: e.target.value }),
+      giroContinue: () => {
+        if (!s.giroOtro.trim()) return;
+        this.setState({ answers: { ...s.answers, giro: 'Otro: ' + s.giroOtro.trim() }, step: s.step + 1, showOtro: false });
+      },
+      c: s.c,
+      onNombre: e => this.setState({ c: { ...s.c, nombre: e.target.value } }),
+      onWhatsapp: e => this.setState({ c: { ...s.c, whatsapp: e.target.value } }),
+      onCorreo: e => this.setState({ c: { ...s.c, correo: e.target.value } }),
+      onSitio: e => this.setState({ c: { ...s.c, sitio: e.target.value } }),
+      contactError: s.contactError || false,
+      submitLabel: s.sending ? 'Enviando…' : 'Quiero mi reporte gratis',
+      submitContact: () => this.submit(),
+      backFromReject: () => this.setState({ status: 'active', step: 2 }),
+      folio: s.folio,
+      waHref: 'https://wa.me/' + waNum + '?text=' + waMsg,
+      showCalc: s.status === 'done' && !!mid,
+      calcAnnual: '$' + annual.toLocaleString('es-MX') + ' MXN',
+      calcNote: 'Estimado transparente: ~15 clientes nuevos al año × el costo que tú nos diste. Ni un peso inventado.'
+    };
+  }
+}
+</script>
+
+
+</body></html>
